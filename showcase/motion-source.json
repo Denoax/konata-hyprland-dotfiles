@@ -39,5 +39,20 @@
       "frames": 63,
       "loopEdit": "0.3 second tail-to-head lap dissolve; original-pace documentary edit, no motion interpolation"
     }
-  ]
+  ],
+  "commonBanner": {
+    "output": "kona-desktop-loop.gif",
+    "size": [
+      990,
+      352
+    ],
+    "nativeFootageSize": [
+      626,
+      352
+    ],
+    "sourceFrames": "same original shell-tour loop",
+    "titlePlate": "Kona Desktop V3 / Arch Linux / Hyprland / Quickshell; Inter OFL typography",
+    "sha256": "57ff188935846f858767194ebf29dca9c5d1ffc53ed91c351df4928daae0c75a",
+    "outputFPS": 30
+  }
 }

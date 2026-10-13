@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="showcase/assets/v3/shell-tour-30fps.gif" alt="Kona Desktop V3 — Arch Linux and Hyprland" width="100%">
+<img src="showcase/assets/v3/kona-desktop-loop.gif" alt="Kona Desktop V3 — Arch Linux and Hyprland" width="100%">
 
 # Kona Desktop V3
 

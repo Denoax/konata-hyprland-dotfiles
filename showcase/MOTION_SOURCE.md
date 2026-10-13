@@ -10,3 +10,7 @@ These are documentary exports of the existing 1920 × 1080 compositor recordings
 Exports are 960 × 540, a 128-color palette, ordered dithering, infinite loop, and alternating 30/40 ms GIF delays. The rate describes file cadence, not current compositor or GPU performance. [Exact source hashes and filters](motion-source.json). Original lower-rate files remain as historical media.
 
 Existing [third-party notices](../THIRD_PARTY_NOTICES.md) apply to the original desktop artwork and Workshop content. These captures do not relicense Konata/Lucky Star imagery as MIT. No new third-party artwork is introduced.
+
+## Common banner canvas
+
+`assets/v3/kona-desktop-loop.gif` uses the same shell loop, fitted to 626 × 352 beside a factual Kona Desktop V3 title plate. The combined banner is 990 × 352. The original desktop is neither stretched nor cropped; the inline shell, menu and terminal clips remain intact. Banner SHA-256: `57ff188935846f858767194ebf29dca9c5d1ffc53ed91c351df4928daae0c75a`.
