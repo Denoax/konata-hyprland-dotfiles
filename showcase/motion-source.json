@@ -1,0 +1,43 @@
+{
+  "sourceRevision": "e1e8ad65ccb7e7b20b82485f959d5249a5ff41b6",
+  "source": "Actual native 1920x1080 compositor masters. Fixed geometry; 30fps sampling of original 1000/33fps recordings. No generated/interpolated motion.",
+  "privacy": "Wi-Fi SSID omitted. Shell weather interval 7.55 through 10.0 seconds omitted. Arch excerpt uses stable workspace only, with entire process/account/path pane omitted. No replacement metrics. Stable Arch source interval is 1.8 through 4.2 seconds, excluding translucent workspace entry/exit.",
+  "files": [
+    {
+      "output": "shell-tour-30fps.gif",
+      "source": "shell-tour.mkv",
+      "sourceSHA256": "f5840b109559adef8d4e3ac409b8138e0b4784f3f53f61423579a4a4211c97a3",
+      "sha256": "03ecfd70618fd60eb60945177fbf601d3762384bbe9e0bb1f42d3b8df712e589",
+      "bytes": 12142000,
+      "filter": "[0:v]trim=start=0:end=7.55,setpts=PTS-STARTPTS[a];[0:v]trim=start=10.0,setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1:a=0,drawbox=x=1836:y=3:w=48:h=31:color=0xB6CAE6:t=fill,scale=960:540:flags=lanczos,fps=30",
+      "nativeAverageFPS": "1000/33",
+      "outputFPS": 30,
+      "frames": 431,
+      "loopEdit": "0.3 second tail-to-head lap dissolve; original-pace documentary edit, no motion interpolation"
+    },
+    {
+      "output": "menu-tour-30fps.gif",
+      "source": "menu-tour.mkv",
+      "sourceSHA256": "e115f10554385e9e0449d97bb056ffcfdc191f97fe94daa7279e9055012d190c",
+      "sha256": "c9cd919ccc52938760e56114baf4a0b54b5062171ab493f54a55d8ea42fc906b",
+      "bytes": 7418436,
+      "filter": "[0:v]drawbox=x=1836:y=3:w=48:h=31:color=0xB6CAE6:t=fill,scale=960:540:flags=lanczos,fps=30",
+      "nativeAverageFPS": "1000/33",
+      "outputFPS": 30,
+      "frames": 329,
+      "loopEdit": "0.3 second tail-to-head lap dissolve; original-pace documentary edit, no motion interpolation"
+    },
+    {
+      "output": "arch-workspace-30fps.gif",
+      "source": "arch-tour.mkv",
+      "sourceSHA256": "145bb07208c340f892dbbf2358051d038f7685bba4a3d852e5cb732873c1ef65",
+      "sha256": "56e33a0a07a0cf750df7825a4b7a4f9d9727b96051862161e40ceb10c2973be6",
+      "bytes": 923619,
+      "filter": "trim=start=1.8:end=4.2,setpts=PTS-STARTPTS,drawbox=x=548:y=445:w=636:h=598:color=0xA6B4CA:t=fill,drawbox=x=1836:y=3:w=48:h=31:color=0xB6CAE6:t=fill,scale=960:540:flags=lanczos,fps=30",
+      "nativeAverageFPS": "1000/33",
+      "outputFPS": 30,
+      "frames": 63,
+      "loopEdit": "0.3 second tail-to-head lap dissolve; original-pace documentary edit, no motion interpolation"
+    }
+  ]
+}

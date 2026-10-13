@@ -23,3 +23,7 @@
 Captures were staged with application windows moved to a temporary ordinary workspace and restored by address afterward. Public Weather location and Wi-Fi labels are replaced with neutral presentation labels; notification content is a generic capture-time entry. Process names, local paths, account names, IP addresses, notification history, personal files and application windows are absent.
 
 Normal workspaces, applications, focus, appearance, profile, audio level and user Weather state were restored after capture. The GIFs use a fixed 1920×1080 compositor camera; they do not contain zoom/pan animation or added caption text.
+
+## Motion refresh
+
+The README now uses 30 fps exports from the same native masters. See [editing, privacy and source notes](MOTION_SOURCE.md). The original filenames above remain historical evidence.

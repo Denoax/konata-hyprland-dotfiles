@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="showcase/assets/v3/kona-v3-banner.webp" alt="Kona Desktop V3 — Arch Linux and Hyprland" width="100%">
+<img src="showcase/assets/v3/shell-tour-30fps.gif" alt="Kona Desktop V3 — Arch Linux and Hyprland" width="100%">
 
 # Kona Desktop V3
 
@@ -32,10 +32,10 @@ Kona keeps the idle desktop simple. The shell appears from the edges, native too
 
 | Interface layer | Terminal layer |
 |:---:|:---:|
-| <img src="showcase/assets/v3/shell-tour.gif" alt="Kona sidebar and dashboard motion" width="100%"> | <img src="showcase/assets/v3/terminal-tour.gif" alt="Kona terminal and Arch workspace tour" width="100%"> |
+| <img src="showcase/assets/v3/shell-tour-30fps.gif" alt="Kona sidebar and dashboard motion" width="100%"> | <img src="showcase/assets/v3/arch-workspace-30fps.gif" alt="Kona terminal and Arch workspace tour" width="100%"> |
 | Quickshell navigation, dashboard, media, audio and session surfaces | Foot/Fish, Fastfetch, Btop, CAVA and the command center |
 
-The GIFs use fixed compositor geometry. There is no simulated camera movement, fake telemetry or screenshot-based functional UI.
+The GIFs use fixed compositor geometry and original recordings sampled at 30 fps. Short lap dissolves close each loop; privacy edits omit the weather segment, Wi-Fi label and native process details. System metrics belong to the historical recording. [Capture and source notes](showcase/MOTION_SOURCE.md).
 
 ## Dashboard
 
@@ -64,7 +64,7 @@ One surface brings together real desktop state without turning the wallpaper int
 
 The auto-hiding left rail keeps Kona's broad navigation: profile, running apps, workspaces, media, Weather, appearance, audio, network, Bluetooth, system tools and power. The right edge has one notification owner with real history, actions and DND. The top bar connects workspaces, time and concise system state.
 
-<img src="showcase/assets/v3/menu-tour.gif" alt="Kona assistant, cheat sheet and menu motion" width="100%">
+<img src="showcase/assets/v3/menu-tour-30fps.gif" alt="Kona assistant, cheat sheet and menu motion" width="100%">
 
 <details>
 <summary><strong>Open the complete surface gallery</strong></summary>
