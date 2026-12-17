@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="showcase/assets/v3/kona-dawn.svg" alt="Kona Desktop — dawn over a mountain lake" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="showcase/assets/v3/kona-desktop-still.png"><img src="showcase/assets/v3/kona-desktop.gif" alt="Kona Desktop — dashboard, music, performance and launcher in Hyprland" width="100%"></picture>
 
 # Kona Desktop V3
 

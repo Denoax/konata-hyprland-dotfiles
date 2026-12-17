@@ -11,9 +11,11 @@ Exports are 960 × 540, a 128-color palette, ordered dithering, infinite loop, a
 
 Existing [third-party notices](../THIRD_PARTY_NOTICES.md) apply to the original desktop artwork and Workshop content. These captures do not relicense Konata/Lucky Star imagery as MIT. No new third-party artwork is introduced.
 
-## Dawn over the pass
+## Desktop tour banner
 
-[The current header](assets/v3/kona-dawn.svg) takes its colour from the sky and snow in [the desktop capture](assets/v3/desktop-kona.webp). The mountain, lake and firs are original SVG paths. The lettering uses outlines from Bodoni Moda and Jost. The clouds and birds drift slowly and hold still with reduced motion.
+The [banner](assets/v3/kona-desktop.gif) shows the actual [Kona V3 shell recording](https://github.com/Denoax/portfolio/blob/824aa8c8c68a01f8d23db46702bfcfd319c358a8/public/assets/previews/kona-loop-20261013.mp4). The dashboard moves from the calendar to media and performance, then the launcher opens. The full desktop stays in frame. A blurred crop of the same recording fills the margin behind the Inter wordmark.
+
+The edit uses source frames 160–225, 28–111 and 137–159 in that order, with four overlapping frames at each interior cut. Frames 159 and 160 meet at the loop point. The source privacy edits remain intact. The 1350 × 480 GIF runs for 5.5 seconds with 165 frames. [Reduced motion](assets/v3/kona-desktop-still.png) shows its first frame.
 
 ## Earlier desktop capture banner
 
