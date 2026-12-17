@@ -11,6 +11,10 @@ Exports are 960 × 540, a 128-color palette, ordered dithering, infinite loop, a
 
 Existing [third-party notices](../THIRD_PARTY_NOTICES.md) apply to the original desktop artwork and Workshop content. These captures do not relicense Konata/Lucky Star imagery as MIT. No new third-party artwork is introduced.
 
-## Common banner canvas
+## Dawn over the pass
+
+[The current header](assets/v3/kona-dawn.svg) takes its colour from the sky and snow in [the desktop capture](assets/v3/desktop-kona.webp). The mountain, lake and firs are original SVG paths. The lettering uses outlines from Bodoni Moda and Jost. The clouds and birds drift slowly and hold still with reduced motion.
+
+## Earlier desktop capture banner
 
 `assets/v3/kona-desktop-loop.gif` uses the same shell loop, fitted to 626 × 352 beside a factual Kona Desktop V3 title plate. The combined banner is 990 × 352. The original desktop is neither stretched nor cropped; the inline shell, menu and terminal clips remain intact. Banner SHA-256: `57ff188935846f858767194ebf29dca9c5d1ffc53ed91c351df4928daae0c75a`.
